@@ -1,5 +1,5 @@
 Information is power and when you are planning any kind of home improvement project, it is money, as well. You will be able to take the information that is provided and use it to independently make the improvements to yours! [Upholstery cleaning Victoria](http://www.carpet-cleaning-victoria.ca/tag/upholstery-cleaning) with the right equipment and supplies, all on your own.
-https://www.boldsky.com/img/2015/06/22-1434972367-shutterstock-188068232.jpg
+[https://www.boldsky.com/img/2015/06/22-1434972367-shutterstock-188068232.jpg](https://www.boldsky.com/img/2015/06/22-1434972367-shutterstock-188068232.jpg)
 Install ceiling fans to circulate the air in your home. During summer the fan can be adjusted to blow down, and during the winter it can adjust to drawing the air up. This increases the efficiency of the utilities in your home so that you pay less for heating and cooling costs and save energy.
 
 One great way to make the inside of your home sparkle is to put new molding in. New molding helps create a fresh sense in your living space. You can purchase special molding with beautiful carvings on them to add a unique touch of elegance and style to your home.
